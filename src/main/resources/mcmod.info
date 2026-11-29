@@ -1,0 +1,19 @@
+[
+{
+  "modid": "ToggleSprint",
+  "name": "ToggleSprint",
+  "description": "Toggle sprint and sneak instead of holding the keys. Includes HUD indicator, fly boost, and customizable display text.",
+  "version": "${version}",
+  "mcversion": "${mcversion}",
+  "url": "https://github.com/Nitrohell/ToggleSprint",
+  "updateUrl": "",
+  "authorList": ["Nitrohell"],
+  "credits": "",
+  "logoFile": "",
+  "screenshots": [],
+  "requiredMods": ["PlayerAPI"],
+  "dependencies": ["PlayerAPI"],
+  "dependants": [],
+  "useDependencyInformation": true
+}
+]

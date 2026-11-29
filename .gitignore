@@ -1,0 +1,22 @@
+# Compiled class files
+*.class
+*.jar
+
+# Gradle build output
+build/
+.gradle/
+
+# IDE project files
+.idea/
+*.iml
+*.ipr
+*.iws
+.classpath
+.project
+.settings/
+eclipse/
+run/
+
+# OS junk
+.DS_Store
+Thumbs.db
